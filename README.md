@@ -39,7 +39,7 @@
 |------|---------|--------------------|
 | 08.09.2026 |  | |
 | 13.09.2026 |  |  |
-| 20.09.2026 |  | [20.09.2026.pptx](https://github.com/user-attachments/files/36541503/20.09.2026.pptx)
+| 20.09.2026 |  | |[20.09.2026.pptx](https://github.com/user-attachments/files/36541503/20.09.2026.pptx)
 |
 | 23.09.2026 |  | [23.09.2026.pdf](https://github.com/user-attachments/files/36541513/23.09.2026.pdf)
  |
