@@ -37,12 +37,19 @@
 
 | Дата | Задание | Выполненная работа |
 |------|---------|--------------------|
-| 08.09.2026 | PDF | DOCX |
-| 13.09.2026 | PDF | PDF |
-| 20.09.2026 | PPTX | — |
-| 23.09.2026 | PDF | PDF |
-| 04.10.2026 | PDF | PDF |
-| 20.10.2026 | PDF | — |
-| 02.12.2026 | PDF | — |
-| 05.12.2026 | Материалы по Kanban | — |
-| 13.12.2026 | PDF | DOCX |
+| 08.09.2026 |  | |
+| 13.09.2026 |  |  |
+| 20.09.2026 |  | [20.09.2026.pptx](https://github.com/user-attachments/files/36541503/20.09.2026.pptx)
+|
+| 23.09.2026 |  | [23.09.2026.pdf](https://github.com/user-attachments/files/36541513/23.09.2026.pdf)
+ |
+| 04.10.2026 | | [4.10.2026.pdf](https://github.com/user-attachments/files/36541522/4.10.2026.pdf)
+ |
+| 20.10.2026 |  | [20.10.2026.pdf](https://github.com/user-attachments/files/36541532/20.10.2026.pdf)
+|
+| 02.12.2026 |  | [2.12.2026.pdf](https://github.com/user-attachments/files/36541537/2.12.2026.pdf)
+|
+| 05.12.2026 |  |[5.12.2026.zip](https://github.com/user-attachments/files/36541546/5.12.2026.zip)
+ |
+| 13.12.2026 |  | [ПР1 (1).pdf](https://github.com/user-attachments/files/36541560/1.1.pdf)
+ |
